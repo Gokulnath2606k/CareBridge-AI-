@@ -9,8 +9,10 @@ CareBridge AI helps families request support and gives volunteers, NGOs, and coo
 ![CareBridge AI interface mockups showing a support search, grocery request, case review, volunteer matching, and impact dashboard](./CareBridge-AI-LinkedIn.jpg)
 
 ## Why CareBridge AI?
-
+    
 When requests arrive through separate messages, coordinators can lose track of who needs help, who is available, and which cases still need attention. CareBridge AI organizes those decisions around a single assistance request, from submission through completion.
+
+live link :https://personal-eqyzmy4u.outsystemscloud.com/carebridge/Login?_ts=639340075953295467
 
 ## Who uses it?
 
